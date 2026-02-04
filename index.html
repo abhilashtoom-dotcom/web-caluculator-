@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Simple Calculator</title>
+        <link rel="stylesheet" href="styles.css">
+        </head>
+    <body>
+        <div class="Calculator-1">
+            
+            <input type="text" id="display" readonly />
+        
+            <br>
+            <div class="buttons">
+               
+             <div class="calculator">
+    <input type="text" id="display" readonly />
+
+    <div class="button">
+      <button onclick="displayValue('1')">1</button>
+      <button onclick="displayValue('2')">2</button>
+      <button onclick="displayValue('3')">3</button>
+      <button class= "bts"onclick="displayValue('+')">+</button>
+
+      <button onclick="displayValue('4')">4</button>
+      <button onclick="displayValue('5')">5</button>
+      <button onclick="displayValue('6')">6</button>
+      <button class= "bts" onclick="displayValue('-')">-</button>
+
+      <button onclick="displayValue('7')">7</button>
+      <button onclick="displayValue('8')">8</button>
+      <button onclick="displayValue('9')">9</button>
+      <button class= "bts" onclick="displayValue('*')">*</button>
+
+
+<button onclick="displayValue('0')">0</button>
+      <button class= "bts"onclick="clearDisplay()">C</button>
+      <button  class="bts"onclick=backspace()>D</button>
+      <button class= "bts"onclick="calculate()">=</button>
+      <button class= "bts"onclick="displayValue('/')">/</button>
+               </div>
+            </div>
+        </div>
+
+
+
+
+
+          
+               <script>
+const display = document.getElementById("display");
+
+function displayValue(value){
+    display.value += value;
+}
+
+function clearDisplay(){
+    display.value = "";
+}
+function backspace(){
+    display.value=display.value.slice(0,-1);
+}
+
+function calculate(){
+    try{
+        display.value = eval(display.value);
+    }
+    catch{
+        display.value = "Error";
+    }
+}
+</script>
+
+                
+                </script>
+                </div>
+                </body>
+</html>
